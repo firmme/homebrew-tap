@@ -1,6 +1,6 @@
 cask "g-terminal" do
-  version "0.4.23"
-  sha256 "a7387ea6511874ffdf939342476c92f02f034ce667450833d1f690c57c783e63"
+  version "0.4.25"
+  sha256 "9b107bb8007c45984b4128176c037b83bf35987ee1c0eb1080f9babcf89cc049"
 
   url "https://github.com/firmme/G-Terminal/releases/download/v#{version}/G-Terminal-#{version}-macos-arm64.tar.gz"
   name "G-Terminal"

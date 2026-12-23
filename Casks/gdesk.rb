@@ -1,6 +1,6 @@
 cask "gdesk" do
-  version "0.6.3"
-  sha256 "2979eb57549dfc0e56d9277816dfcd95666413153b88818ddfbf89c79b3f00f5"
+  version "0.6.4"
+  sha256 "b135822bbbe8e264fa5fc2a043ed3cb9d97edd2dec222b71e7f43e9949c130a0"
 
   url "https://github.com/firmme/gdesk-client/releases/download/v#{version}/GDesk-macOS-arm64.zip"
   name "GDesk"

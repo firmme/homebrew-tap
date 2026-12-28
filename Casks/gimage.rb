@@ -1,6 +1,6 @@
 cask "gimage" do
-  version "0.3.29"
-  sha256 "551e135b48cba4454b66bfc0bda3d08e5be208d76395843ded6c4484272cc853"
+  version "0.3.31"
+  sha256 "66141d89052b09a4d6d5a317a85f018c2a01f8c913e24c389de80ae111585e64"
 
   url "https://github.com/firmme/GImage/releases/download/v#{version}/GImage-#{version}-macos-arm64.zip"
   name "GImage"
